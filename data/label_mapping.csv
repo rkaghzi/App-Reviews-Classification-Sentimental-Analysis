@@ -1,0 +1,31 @@
+domain,category,requirement_type,reason
+games,aesthetics,UI,"Visual appearance, layout, and design."
+games,cost,MASKED,"Business/pricing; type masked, sentiment kept."
+games,effectiveness,Functional,Whether app features accomplish user goals.
+games,efficiency,Non-Functional,"Performance, speed, and resource usage."
+games,enjoyability,Non-Functional,User engagement and satisfaction quality.
+games,general,MASKED,"Too broad; type masked, sentiment kept."
+games,learnability,UI,Ease of learning the interface.
+games,reliability,Non-Functional,"Crashes, bugs, and stability."
+games,safety,Non-Functional,User safety and content moderation.
+games,security,Non-Functional,"Privacy, authentication, and data protection."
+games,NaN,MASKED,"Non-opinion sentence (is_opinion=False); sentiment=Neutral, type masked."
+productivity,compatibility,Non-Functional,"Device, OS, and version interoperability."
+productivity,cost,MASKED,"Business/pricing; type masked, sentiment kept."
+productivity,effectiveness,Functional,Whether app features accomplish user goals.
+productivity,efficiency,Non-Functional,"Performance, speed, and resource usage."
+productivity,general,MASKED,"Too broad; type masked, sentiment kept."
+productivity,reliability,Non-Functional,"Crashes, bugs, and stability."
+productivity,security,Non-Functional,"Privacy, authentication, and data protection."
+productivity,usability,UI,Interaction and ease of use.
+productivity,NaN,MASKED,"Non-opinion sentence (is_opinion=False); sentiment=Neutral, type masked."
+social networking,cost,MASKED,"Business/pricing; type masked, sentiment kept."
+social networking,effectiveness,Functional,Whether app features accomplish user goals.
+social networking,efficiency,Non-Functional,"Performance, speed, and resource usage."
+social networking,enjoyability,Non-Functional,User engagement and satisfaction quality.
+social networking,general,MASKED,"Too broad; type masked, sentiment kept."
+social networking,reliability,Non-Functional,"Crashes, bugs, and stability."
+social networking,safety,Non-Functional,User safety and content moderation.
+social networking,security,Non-Functional,"Privacy, authentication, and data protection."
+social networking,usability,UI,Interaction and ease of use.
+social networking,NaN,MASKED,"Non-opinion sentence (is_opinion=False); sentiment=Neutral, type masked."

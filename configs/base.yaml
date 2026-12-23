@@ -1,0 +1,37 @@
+paths:
+  raw_data: Datasets/AWARE_Comprehensive.csv
+  metadata: Datasets/AWARE_metadata.csv
+  label_mapping: data/label_mapping.csv
+  processed_dir: data/processed
+  splits_dir: data/splits
+  predictions_dir: results/predictions
+  metrics_dir: results/metrics
+  tables_dir: results/tables
+  figures_dir: results/figures
+
+split:
+  n_splits: 20
+  train_folds: 14
+  val_folds: 3
+  test_folds: 3
+  seed: 42
+
+training:
+  seeds: [13, 21, 42, 87, 123]
+  max_length: 128
+  batch_size: 16
+  epochs: 5
+  learning_rates: [2.0e-5, 3.0e-5]
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  lambda_type: 1.0
+  lambda_sent: 1.0
+
+svm:
+  ngram_range: [1, 2]
+  c_values: [0.01, 0.1, 1.0, 10.0]
+
+models:
+  encoders:
+    - bert-base-uncased
+    - distilbert-base-uncased
